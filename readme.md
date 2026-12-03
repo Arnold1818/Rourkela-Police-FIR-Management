@@ -71,7 +71,7 @@ The application provides police personnel with interfaces to view, register, and
 
 ## 📌 Repository Purpose
 
-This repository serves as a visual and technical showcase of the project. It contains project documentation, architecture diagrams, and demonstration screenshots. The application's source code and database are not included.
+This repository serves as a visual and technical showcase of the project. It contains project documentation, and demonstration screenshots. The application's source code and database are not included.
 
 ---
 
