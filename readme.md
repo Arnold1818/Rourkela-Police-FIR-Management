@@ -36,25 +36,20 @@ The application provides police personnel with interfaces to view, register, and
 - Search for FIR status using the required information.
 - Follow the designated verification workflow to access available status information.
 
-## 🏗️ System Architecture
-
-The application follows a web-based architecture connecting the user interface, application logic, and database layer.
-
-![System Architecture](architecture/system-architecture.png)
 
 ## 🖥️ Screenshots
 
 ### View Single FIR Details
-![View FIR](screenshots/view-single-fir.png)
+![View FIR](screenshots/viewSingleFIR.png)
 
 ### Upload New FIR Details
-![Upload FIR](screenshots/upload-fir.png)
+![Upload FIR](screenshots/uploadFIR.png)
 
 ### Modify Single FIR Details
-![Modify FIR](screenshots/modify-fir.png)
+![Modify FIR](screenshots/modifyFIR.png)
 
 ### Citizen FIR Status
-![FIR Status](screenshots/citizen-fir-status.png)
+![FIR Status](screenshots/viewStatus.png)
 
 ## 🛠️ Technology Stack
 
